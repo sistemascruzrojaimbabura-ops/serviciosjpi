@@ -158,10 +158,10 @@
                 "gastroenterología"
             ],
             "habilitado": true,
-            "horarioSemana": "Miércoles: 14:00 a 18:30",
+            "horarioSemana": "Martes: 09:30 a 12:30",
             "horarioFinSemana": "No aplica",
             "horarioFeriado": "No aplica",
-            "agendamiento": "Para la atención es necesario realizar un agendamiento enviando un mensaje al siguiente número: https://wa.me/593994349535 en el cual se debe colocar el servicio deseado, el nombre del paciente y la hora requerida (Ej: Gastroenterología, Juan Pérez, Miércoles a las 16:00) nuestro personal verificará la disponibilidad del horario y se contactará inmediatamente."
+            "agendamiento": "Para la atención es necesario realizar un agendamiento enviando un mensaje al siguiente número: https://wa.me/593994349535 en el cual se debe colocar el servicio deseado, el nombre del paciente y la hora requerida (Ej: Gastroenterología, Juan Pérez, Marte a las 10:00) nuestro personal verificará la disponibilidad del horario y se contactará inmediatamente."
         },
         {
             "id": "1765570538431",
@@ -261,7 +261,7 @@
         {
             "id": "1770412749513",
             "tipo": "capacitacion",
-            "nombre": "Curso de Inyectología y Farmacología en Emergencias Extrahospitalarias",
+            "nombre": "Curso de Inyectología Técnica de aplicación segura de medicamentos",
             "contacto": "Para mayor información e inscripciones comunicarse directamente al siguiente número de WhatsApp https:wa.me/593995127034",
             "keywords": [
                 "inyectología",
@@ -270,9 +270,9 @@
                 "farmacología",
                 "emergencias"
             ],
-            "habilitado": false,
-            "fechasRealizacion": "07,08 y 10 de agosto",
-            "horario": "8:00 AM - 17:30 PM",
+            "habilitado": true,
+            "fechasRealizacion": "06, 13 y 20 de diciembre",
+            "horario": "8:00 AM - 17:00 PM",
             "costo": "$50",
             "descripcion": "Duración 30 horas\nDirigido a todo público\nCon certificado avalado por Cruz Roja Junta Provincial de Imbabura"
         },
@@ -314,6 +314,6 @@
             "promocionVigente": false
         }
     ],
-    "ultimaActualizacion": "2026-11-09T17:31:39.801Z",
+    "ultimaActualizacion": "2026-11-24T15:13:52.934Z",
     "version": "3.0"
 }
