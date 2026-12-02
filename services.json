@@ -173,7 +173,7 @@
                 "traumatólogo",
                 "traumatología"
             ],
-            "habilitado": true,
+            "habilitado": false,
             "horarioSemana": "Lunes a viernes de 8 a 10 am, martes - miércoles y viernes de 4 a 6 pm",
             "horarioFinSemana": "No aplica",
             "horarioFeriado": "No aplica",
@@ -297,23 +297,24 @@
         {
             "id": "1787690361527",
             "tipo": "promocion",
-            "nombre": "Campaña de Promoción",
+            "nombre": "Promoción en Medicina General",
             "contacto": "Para la atención es necesario realizar un agendamiento enviando un mensaje al siguiente número: https://wa.me/593994349535 en el cual se debe colocar el servicio deseado, el nombre del paciente y la hora requerida (Ej: Campaña, Juan Pérez, Lunes a las 16:00) nuestro personal verificará la disponibilidad del horario y se contactará inmediatamente.",
             "keywords": [
+                "promoción",
                 "campaña",
                 "especialista",
                 "campaña"
             ],
             "habilitado": true,
-            "fechaInicio": "2026-10-15",
-            "fechaFin": "2026-10-17",
+            "fechaInicio": "2026-12-10",
+            "fechaFin": "2026-12-12",
             "precioNormal": "30",
             "precioPromocion": "25",
-            "descripcion": "Consulta de Medicina General\nAsesoria Nutricional\nDetección de osteopenia y osteoporosis\níndice de masa corporal y signos vitales\nEcografías\nHorario de atención 8H00 a 18h00 en las instalaciones de Cruz Roja Imbabura",
-            "estadoPromocion": "expirada",
-            "promocionVigente": false
+            "descripcion": "Consulta de Medicina General\nRastreo Ecográfico\nDetección de osteopenia y osteoporosis\níndice de masa corporal y signos vitales\nHorario de atención 8H00 a 18h00 en las instalaciones de Cruz Roja Imbabura",
+            "estadoPromocion": "vigente",
+            "promocionVigente": true
         }
     ],
-    "ultimaActualizacion": "2026-11-24T15:13:52.934Z",
+    "ultimaActualizacion": "2026-12-02T16:11:46.718Z",
     "version": "3.0"
 }
